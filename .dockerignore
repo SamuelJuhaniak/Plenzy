@@ -1,0 +1,15 @@
+.git
+.github
+.agents
+.env
+.env.*
+!.env.example
+node_modules
+vendor
+public/hot
+public/build
+public/storage
+bootstrap/cache/*.php
+bootstrap/ssr
+storage
+*.log
